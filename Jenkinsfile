@@ -7,7 +7,7 @@ pipeline {
         // Students: change these values for your own two repositories and Docker Hub account.
         DOCKERHUB_USERNAME = "shibilbasith11"
         IMAGE_NAME = "taskflow"
-        GITOPS_REPO_URL = "https://github.com/Shibil-Basith/student-app-gitops.git"
+        GITOPS_REPO_URL = "https://github.com/shibil-2001/student-app-gitops.git"
         GITOPS_BRANCH = "main"
         DOCKERHUB_CREDENTIALS_ID = "dockerhub-creds"
         GITOPS_CREDENTIALS_ID = "gitops-repo-creds"
